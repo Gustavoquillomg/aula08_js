@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulário</title>
+  <script>
+    let nome = "";
+    let idade = "";
+
+    function guardar() {
+      // Pega o valor do input nome
+      nome = document.getElementById("inputNome").value;
+
+      if (nome === "") {
+        alert("Por favor, digite seu nome!");
+        return;
+      }
+
+      // Esconde o formulário de nome
+      document.getElementById("formNome").style.display = "none";
+
+      // Mostra o formulário de idade
+      document.getElementById("formIdade").style.display = "block";
+    }
+
+    function exibir() {
+      // Pega o valor do input idade
+      idade = document.getElementById("inputIdade").value;
+
+      if (idade === "" || isNaN(idade)) {
+        alert("Por favor, digite uma idade válida!");
+        return;
+      }
+
+      alert("Seu nome é " + nome + " e você tem " + idade + " anos");
+    }
+  </script>
+</head>
+<body>
+  <!-- Formulário para o nome -->
+  <div id="formNome">
+    <label for="inputNome">Digite seu nome:</label>
+    <input type="text" id="inputNome">
+    <button onclick="guardar()">Guardar</button>
+  </div>
+
+  <!-- Formulário para a idade (inicia escondido) -->
+  <div id="formIdade" style="display:none;">
+    <label for="inputIdade">Digite sua idade:</label>
+    <input type="number" id="inputIdade">
+    <button onclick="exibir()">Exibir</button>
+  </div>
+</body>
+</html>

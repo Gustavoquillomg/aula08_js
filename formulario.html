@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+    <html lang="pt-br">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Formulário</title>
+            <script>
+                var nome = "";
+                var idade = "";
+                function guardar(){
+                    nome = document.getElementById("inputNome").value;
+                }
+                    document.getElementById("formNome").style.display = "none";
+                    document.getElementById("formIdade").style.display = "block";
+                function exibir(){
+                     idade = document.getElementById("inputIdade").value;
+                }
+                    alert("Seu nome é " + nome + " e você tem " + idade + " anos");
+                
+                   
+                </script>
+        </head>
+
+        <body>
+            <div class="formNome">
+                <input type="text" id="ImputNome" placeholder="Digite seu nome">
+                <button onclick="guardar()">GUARDAR</button>
+            </div>
+            
+            <div class="formIdade"  style="display:none;">
+                <input type="number" id="inputIdade" placeholder="Digite sua idade">
+                <button onclick="exibir()">EXIBIR</button>
+            </div>
+             
+        </body>
+    </html>

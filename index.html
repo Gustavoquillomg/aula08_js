@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+    <html lang="pt-br">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Formulário de Imput</title>
+            <script>
+                function enviar(){
+                    var valor = document.getElementById("textinput").value;
+                    alert("Você digitou: "+ valor);
+                    //reload da página
+                    // location.reload();
+                    //limpar campo de input ao invés de limpar a página
+                    document.getElementById("textinput").value ="";
+                }
+            </script>
+
+        </head>
+
+        <body>
+            <input type="text" id="textinput" placeholder="Digite algo aqui">
+            <button onclick="enviar()">OK</button>
+
+        </body>
+    </html>
